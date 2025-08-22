@@ -1,0 +1,18 @@
+{
+  "name": "pdf-to-voice-pro-v6",
+  "version": "6.0.0",
+  "description": "Neon dark UI \u2022 Robust uploader \u2022 Google Translator \u2022 Editable text \u2022 TTS MP3 download",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "gtts": "^0.2.1",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "node-fetch": "^3.3.2"
+  }
+}
